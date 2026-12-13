@@ -18,4 +18,4 @@ python3 main.py
 
 Writes the line (67 characters) to `/output/entry.txt` and prints it.
 
-Competition: https://make.fun/bounty/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604
+Competition: [AI Coworker One-Liner Sprint on make.fun](https://make.fun/bounty/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604)
